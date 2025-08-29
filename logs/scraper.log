@@ -1,0 +1,15 @@
+[2025-08-29 12:00:02] INFO: Puppeteer browser ishga tushdi
+[2025-08-29 12:00:05] INFO: Adminning URL manzili yuklandi: https://www.examplecasino.com/aviator
+[2025-08-29 12:00:10] INFO: HTML sahifa muvaffaqiyatli olindi
+[2025-08-29 12:00:15] INFO: O'yin elementlari aniqlash boshlandi
+[2025-08-29 12:00:20] INFO: Raundlar va coefficients parslandi: [1.1, 1.3, 1.5]
+[2025-08-29 12:00:25] INFO: O'yin statistikasi saqlandi
+[2025-08-29 12:01:00] WARN: Playwright sahifa elementini topa olmadi, qayta urinish
+[2025-08-29 12:01:05] INFO: Element topildi va parsing davom ettirildi
+[2025-08-29 12:01:10] INFO: Raundlar va coefficients yangilandi: [1.2, 1.4, 1.7]
+[2025-08-29 12:02:00] INFO: Browser sessiyasi yopildi
+[2025-08-29 12:03:20] INFO: Admin Boshlash tugmasi bosilganda yangi raund kuzatuvi boshlandi
+[2025-08-29 12:03:30] INFO: Raund 1 coefficients: [1.2, 1.5, 1.8]
+[2025-08-29 12:03:41] INFO: Raund 1 yakunlandi va statistika bazaga saqlandi
+[2025-08-29 12:04:10] INFO: Qisqa push xabari yuborildi: "XX da o'yinni toxtating!"
+[2025-08-29 12:04:15] INFO: Admin Toxtatish tugmasini bosdi, kuzatuv to'xtatildi

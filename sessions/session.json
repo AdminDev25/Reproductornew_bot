@@ -1,0 +1,29 @@
+{
+  "admin": {
+    "telegram_login": "",
+    "telegram_username": "",
+    "telegram_id": "",
+    "bookmaker_site": "",
+    "email": "",
+    "account_login": "",
+    "account_password": "",
+    "account_id": "",
+    "account_url": "",
+    "registered": false
+  },
+  "bot_state": {
+    "current_step": "start",
+    "selected_game": "",
+    "scraper_status": "stopped"
+  },
+  "statistics": {
+    "aviator": {
+      "rounds": [],
+      "last_round_time": null
+    },
+    "luckyjet": {
+      "rounds": [],
+      "last_round_time": null
+    }
+  }
+}

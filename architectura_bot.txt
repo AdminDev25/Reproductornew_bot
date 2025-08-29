@@ -1,0 +1,30 @@
+reproductornew_bot/
+│── main.py                # Asosiy Python bot fayli (aiogram/telebot)
+│── config.py              # Token, DB va sozlamalar
+│── requirements.txt       # Python kutubxonalar ro‘yxati
+│── package.json           # Node.js modullar uchun (Puppeteer/Playwright)
+│── scraper.js             # Puppeteer/Playwright scraper kodi
+│── parser.py              # HTML parser va tahlilchi
+│── handlers.py            # Bot uchun handlerlar
+│── utils.py               # Qo‘shimcha yordamchi funksiyalar
+│── production_engine.py   # Statistik tahlil moduli
+│── database/
+│   ├── db.py              # MySQL ulanish va ORM funksiyalari
+│   └── migrations.sql     # Jadval yaratish va migratsiyalar
+│── modules/
+│   ├── register.py
+│   ├── cabinet.py
+│   ├── games.py           # Aviator/LuckyJet o‘yinlarini boshqarish
+│   └── notifier.py
+│── web/
+│   ├── aviator.html
+│   ├── luckyjet.html
+│   ├── aviator.js
+│   └── luckyjet.js
+│── test_casino.php        # Serverda barcha fayllarni tekshirish uchun
+│── logs/
+│   ├── bot.log
+│   └── scraper.log
+│── sessions/
+│   └── *.json
+└── README.md

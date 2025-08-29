@@ -1,0 +1,19 @@
+{
+  "name": "reproductornew_bot",
+  "version": "1.0.0",
+  "description": "Node.js modullar va scraperlar uchun package.json",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "playwright-install": "playwright install"
+  },
+  "author": "Admin Developer",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.3.8",
+    "playwright": "^1.43.0",
+    "axios": "^1.7.6",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1"
+  }
+}
